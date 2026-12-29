@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Personal Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #100d20;
+      color: white;
+      line-height: 1.7;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(16,13,32,0.95);
+      border-bottom: 1px solid #34264e;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #d8a7ff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #e5a4ff;
+    }
+
+    section {
+      padding: 90px 10%;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        radial-gradient(circle at top right, #642d89 0%, transparent 40%),
+        radial-gradient(circle at bottom left, #30205e 0%, transparent 45%),
+        #100d20;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 75px);
+      line-height: 1.2;
+      margin: 20px 0;
+    }
+
+    .hero h1 span {
+      color: #d69aff;
+    }
+
+    .hero p {
+      color: #c7bdd8;
+      max-width: 600px;
+      font-size: 18px;
+    }
+
+    .tag {
+      color: #e6baff;
+      border: 1px solid #9e63ca;
+      padding: 8px 20px;
+      border-radius: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 13px 28px;
+      background: linear-gradient(90deg, #a855f7, #ec4899);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: transform 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+    }
+
+    h2 {
+      font-size: 36px;
+      color: #d69aff;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .content {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      color: #d0c8df;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .card {
+      background: #211a36;
+      border: 1px solid #44315d;
+      border-radius: 18px;
+      padding: 28px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #c084fc;
+      box-shadow: 0 10px 30px #0005;
+    }
+
+    .card h3 {
+      color: #e2b5ff;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #c7bdd8;
+    }
+
+    .contact {
+      text-align: center;
+      background: #19132b;
+    }
+
+    .contact p {
+      color: #d0c8df;
+    }
+
+    .contact a {
+      color: #e2b5ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #0a0813;
+      color: #a99dbd;
+    }
+
+    @media(max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 12px;
+      }
+
+      section {
+        padding: 65px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">MY PORTFOLIO ✨</div>
+    <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#photography">Photography</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+  </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <span class="tag">WELCOME TO MY CREATIVE WORLD</span>
+
+    <h1>Hello, I'm <span>Sahana BN Shet</span>!</h1>
+
+    <p>
+      Detail-oriented B.Sc. graduate with strong skills in Python and Machine Learning. Experienced in data pre-processing, exploratory data analysis, and building predictive models using real-world datasets. Proficient in Pandas, NumPy, and Scikit-learn, with a solid understanding of model evaluation techniques. Seeking an entry-level role to apply analytical and problem-solving skills. 
+    </p>
+
+    <a href="#about" class="btn">Explore My Portfolio ↗</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me 💜</h2>
+    <div class="content">
+      <p>
+        Hello! I am Sahana BN Shet . Welcome to my personal portfolio.
+        I am passionate about creativity, technology and learning.
+        I enjoy working on new projects and improving my skills.
+        This website is a small introduction to my journey,
+        interests and achievements.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills 🚀</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>💻 HTML</h3>
+        <p>Creating beautiful website structures.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎨 CSS</h3>
+        <p>Designing attractive and responsive websites.</p>
+      </div>
+
+      <div class="card">
+        <h3>🐍 Python</h3>
+        <p>Learning programming and logical thinking.</p>
+      </div>
+
+      <div class="card">
+        <h3>🌟 Creativity</h3>
+        <p>Turning innovative ideas into reality.</p>
+      </div>
+    </div>
+  </section>
+
+
+<!-- PHOTOGRAPHY SECTION -->
+<section id="photography">
+  <h2>My Photography 📸</h2>
+
+  <div class="content">
+    <p>
+      Every picture tells a story.
+      Here are some beautiful moments captured through my lens.
+    </p>
+  </div>
+
+  <div class="gallery">
+
+    <div class="photo">
+      <img src="images/photo1.jpeg" alt="My photography 1" width ="400">
+      <h3>Nature 🌿</h3>
+    </div>
+
+    <div class="photo">
+      <img src="images/photo2.jpeg" alt="My photography 2" width ="400">
+      <h3>Beautiful Moments ✨</h3>
+    </div>
+
+    <div class="photo">
+      <img src="images/photo3.jpeg" alt="My photography 3" width ="400">
+      <h3>Travel 🌍</h3>
+    </div>
+
+    <div class="photo">
+      <img src="images/photo4.jpeg" alt="My photography 4" width ="400">
+      <h3>Creativity 🎨</h3>
+    </div>
+
+    <div class="photo">
+      <img src="images/photo5.jpeg" alt="My photography 5" width ="400">
+      <h3>Memories 💜</h3>
+    </div>
+
+    <div class="photo">
+      <img src="images/photo6.jpeg" alt="My photography 6" width ="400">
+      <h3>My Favourite Clicks 📷</h3>
+    </div>
+
+  </div>
+</section>
+
+
+  <section id="projects">
+    <h2>My Projects 🌈</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 01</h3>
+        <p>My personal portfolio website.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 02</h3>
+        <p>House Price Prediction Model using Python.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 03</h3>
+        <p>Codesoft mini project.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let's Connect! 💌</h2>
+    <p>Have an idea or opportunity? I would love to hear from you.</p>
+
+    <a class="btn" href="mailto:yourmail@example.com">
+      Send Me an Email
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2026 Your Name | Designed with 💜 and Creativity</p>
+  </footer>
+
+</body>
+</html>
